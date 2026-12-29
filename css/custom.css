@@ -5,7 +5,7 @@ body {
   background-color: #121212;
   background-image:
     linear-gradient(180deg, rgba(18, 18, 18, 0.15) 0%, rgba(18, 18, 18, 0.55) 42%, rgba(18, 18, 18, 0.92) 68%, #121212 100%),
-    url("images/banner.jpg");
+    url("../images/banner.jpg");
   background-repeat: no-repeat, no-repeat;
   background-position: center top, center top;
   background-size: cover, cover;
