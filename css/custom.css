@@ -1,14 +1,39 @@
-/* custom.css - full-bleed banner background over LittleLink v3.11.0 */
-/* The gradient is layered on top of the photo so the buttons and text stay readable,
-   and it fades into the theme background so the page looks intentional, not cut off. */
-body {
-  background-color: #121212;
-  background-image:
-    linear-gradient(180deg, rgba(18, 18, 18, 0.15) 0%, rgba(18, 18, 18, 0.55) 42%, rgba(18, 18, 18, 0.92) 68%, #121212 100%),
-    url("../images/banner.jpg");
-  background-repeat: no-repeat, no-repeat;
-  background-position: center top, center top;
-  background-size: cover, cover;
-  background-attachment: fixed, fixed;
-  min-height: 100vh;
+/* custom.css - full-bleed banner backdrop for LittleLink v3.11.0 */
+/* The art carries its own title text, so it is blurred and darkened: it reads as
+   a backdrop instead of fighting the h1 sitting on top of it. */
+html {
+  background: #121212;
+}
+
+.bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bg::before {
+  content: "";
+  position: absolute;
+  inset: -3%;
+  background: url("../images/banner.jpg") center 22% / cover no-repeat;
+  filter: blur(4px) brightness(0.62) saturate(1.05);
+}
+
+.bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(18, 18, 18, 0.1) 0%,
+    rgba(18, 18, 18, 0.45) 40%,
+    rgba(18, 18, 18, 0.85) 68%,
+    #121212 100%
+  );
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .avatar { box-shadow: 0 0 0 3px rgba(18, 18, 18, 0.9); }
 }
