@@ -1,10 +1,14 @@
-/* custom.css - banner header added on top of LittleLink v3.11.0 */
-.banner {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  border-radius: 8px;
-  margin-bottom: 1.5rem;
+/* custom.css - full-bleed banner background over LittleLink v3.11.0 */
+/* The gradient is layered on top of the photo so the buttons and text stay readable,
+   and it fades into the theme background so the page looks intentional, not cut off. */
+body {
+  background-color: #121212;
+  background-image:
+    linear-gradient(180deg, rgba(18, 18, 18, 0.15) 0%, rgba(18, 18, 18, 0.55) 42%, rgba(18, 18, 18, 0.92) 68%, #121212 100%),
+    url("images/banner.jpg");
+  background-repeat: no-repeat, no-repeat;
+  background-position: center top, center top;
+  background-size: cover, cover;
+  background-attachment: fixed, fixed;
+  min-height: 100vh;
 }
