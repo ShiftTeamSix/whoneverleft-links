@@ -1,0 +1,10 @@
+/* custom.css - banner header added on top of LittleLink v3.11.0 */
+.banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
